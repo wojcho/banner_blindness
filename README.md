@@ -17,7 +17,7 @@
 - [x] use react router to wire the application together
 - [x] link builder
 - [x] finalization page
-- [ ] create content variety
+- [x] create content variety
 
 ---
 
@@ -78,17 +78,17 @@ According to specification and examples from `/src/PortalTypes.ts`
 scenarios
 
 - [x] ecommerce
-  - [x] technology
-  - [x] clothes
+  - [x] technology -> DJI Osmo Pocket 3 Creator Combo
+  - [x] clothes -> Beige Minimalist Cotton Oxford Shirt
 - [x] encyclopedia
-  - [x] biology
-  - [x] history
+  - [x] biology -> Amanita muscaria
+  - [x] history -> Battle of Vienna
 - [x] gallery
-  - [x] nature
-  - [x] landmarks
+  - [x] nature -> Desert horizon
+  - [x] landmarks -> Ancient Rome
 - [x] newspaper
-  - [x] politics
-  - [x] finance
+  - [x] politics -> Presidential Debate Goes Off Script After Candidate's Unexpected Response
+  - [x] finance -> Interest Rate Mystery: What Central Banks Could Do Next
 
 - [x] ads
   - [x] error
