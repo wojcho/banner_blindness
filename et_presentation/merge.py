@@ -111,19 +111,19 @@ print(cleaned[["Media",
 plot_metrics = {
     "Duration of interval (ms)": "Duration_of_interval",
 
+    "Time to first fixation AOI (ms)": "Time_to_first_whole_fixation_AOI",
+
     "Total duration of fixations (ms)": "Total_duration_of_whole_fixations",
     "Total duration of fixations AOI (ms)": "Total_duration_of_whole_fixations_AOI",
 
-    "Average duration of fixations (ms)": "Average_duration_of_whole_fixations",
-    "Average duration of fixations AOI (ms)": "Average_duration_of_whole_fixations_AOI",
+    # "Average duration of fixations (ms)": "Average_duration_of_whole_fixations",
+    # "Average duration of fixations AOI (ms)": "Average_duration_of_whole_fixations_AOI",
 
     "Number of fixations": "Number_of_whole_fixations",
     "Number of fixations AOI": "Number_of_whole_fixations_AOI",
 
-    "Duration of first fixation (ms)": "Duration_of_first_whole_fixation",
-    "Duration of first fixation AOI (ms)": "Duration_of_first_whole_fixation_AOI",
-
-    "Time to first fixation AOI (ms)": "Time_to_first_whole_fixation_AOI",
+    # "Duration of first fixation (ms)": "Duration_of_first_whole_fixation",
+    # "Duration of first fixation AOI (ms)": "Duration_of_first_whole_fixation_AOI",
 }
 
 # Order stimuli for consistent x-axis
@@ -140,7 +140,7 @@ stimulus_order = [
 ]
 
 # ---------- Figure 1: bar plots per metric, grouped by stimulus ----------
-fig, axes = plt.subplots(5, 2, figsize=(16, 14))
+fig, axes = plt.subplots(3, 2, figsize=(16, 8))
 axes = axes.ravel()
 
 for ax, (title, col) in zip(axes, plot_metrics.items()):
@@ -168,7 +168,7 @@ fig.savefig("metrics_by_stimulus.png", dpi=150, bbox_inches="tight")
 print("Saved metrics_by_stimulus.png")
 
 # ---------- Figure 2: line plot of each metric across the 9 stimuli for every recording ----------
-fig2, axes2 = plt.subplots(5, 2, figsize=(16, 12), sharex=True)
+fig2, axes2 = plt.subplots(3, 2, figsize=(16, 8), sharex=True)
 axes2 = axes2.ravel()
 
 for ax, (title, col) in zip(axes2, plot_metrics.items()):
