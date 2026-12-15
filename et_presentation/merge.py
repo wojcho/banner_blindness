@@ -129,14 +129,14 @@ plot_metrics = {
 # Order stimuli for consistent x-axis
 stimulus_order = [
     "captchapigeon",
-    "ecommercepigeontechnology",
-    "ecommercepigeonclothes",
     "encyclopediapigeonbiology",
     "encyclopediapigeonhistory",
-    "gallerypigeonnature",
-    "gallerypigeonlandmarks",
+    "ecommercepigeontechnology",
+    "ecommercepigeonclothes",
     "newspaperpigeonpolitics",
     "newspaperpigeonfinance",
+    "gallerypigeonlandmarks",
+    "gallerypigeonnature",
 ]
 
 # ---------- Figure 1: bar plots per metric, grouped by stimulus ----------
