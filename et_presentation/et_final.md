@@ -236,7 +236,8 @@ Advertisement banner is a "hot potato". User observes it on their way to search,
 
 - Sample size was N=5. The study has mostly explorational character.
 - The tested persons who were about to be tested had opportunity to observe the test setup. This has made user interaction more targeted among test subjects tested later. 
-- Content of the pages influenced the results, as some of the user tasks were harder than others, resulting in . Also one timeline was tested, without randomization of order.
+- Content of the pages influenced the results, as some of the user tasks were harder than others, resulting in cofounding.
+- Only one timeline was tested, without randomization of order of impulses.
 
 ## Thank you for your attention
 
