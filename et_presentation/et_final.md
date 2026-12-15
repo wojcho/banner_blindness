@@ -78,18 +78,6 @@ header-includes:
 
 \raggedright
 
-## E-commerce
-
-- Generic banner on top (clothes) vs
-- Flashy banner with a face on side (technology)
-
-\centering
-
-![E-commerce clothing](./ecommerce-clothing.png){width=50%}\hfill
-![E-commerce technology](./ecommerce-technology.png){width=50%}
-
-\raggedright
-
 ## Encyclopedia
 
 - Banner on side (biology) vs
@@ -102,6 +90,30 @@ header-includes:
 
 \raggedright
 
+## E-commerce
+
+- Flashy banner with a face on side (technology) vs
+- Generic banner on top (clothes)
+
+\centering
+
+![E-commerce technology](./ecommerce-technology.png){width=50%}\hfill
+![E-commerce clothing](./ecommerce-clothing.png){width=50%}
+
+\raggedright
+
+## Newspaper
+
+- Generic on top (politics) vs
+- Flashy on side (finance)
+
+\centering
+
+![Newspaper politics](./newspaper-politics.png){width=50%}\hfill
+![Newspaper finance](./newspaper-finance.png){width=50%}
+
+\raggedright
+
 ## Gallery
 
 - Generic (landmarks) vs
@@ -111,18 +123,6 @@ header-includes:
 
 ![Gallery landmarks](./gallery-landmarks.png){width=50%}\hfill
 ![Gallery nature](./gallery-nature.png){width=50%}
-
-\raggedright
-
-## Newspaper
-
-- Flashy on side (finance) vs
-- Generic on top (politics)
-
-\centering
-
-![Newspaper finance](./newspaper-finance.png){width=50%}\hfill
-![Newspaper politics](./newspaper-politics.png){width=50%}
 
 \raggedright
 
@@ -152,7 +152,7 @@ header-includes:
 
 ## Summary
 
-- Time to first fixation on advertisement content is often short, although gaze of the user quickly shifts elsewhere, and total percentage of fixations on the banner is small.
+- Time to first fixation on advertisement content is varied. In some cases (newspaper politics), although the first fixation on the banner occurs quickly, gaze of the user quickly shifts elsewhere, and total percentage of fixations on the banner is small. Placement which required extra navigation resulted in long time to first fixation in AOI.
 - Flashy banner style, faces, or related text did not seem to influence user attention.
 - Attention correlated most with placement near navigational elements (ecommerce), and lack of alternatives (captcha), staticness of overlay (gallery). That most likely was accidental attention, because the users did not start reading the banners.
 - During later tasks, users fixated on the banners less. Effect of banner blindness might be increased by familiarity with the website interface and task.
@@ -224,7 +224,7 @@ Advertisement banner is a "hot potato". User observes it on their way to search,
 
 ## Conclusions
 
-- Time to first fixation on advertisement content is often short, although gaze of the user quickly shifts elsewhere, and total percentage of fixations on the banner is small.
+- Time to first fixation on advertisement content is varied. In some cases (newspaper politics), although the first fixation on the banner occurs quickly, gaze of the user quickly shifts elsewhere, and total percentage of fixations on the banner is small. Placement which required extra navigation resulted in long time to first fixation in AOI.
 - Flashy banner style, faces, or related text did not seem to influence user attention.
 - Attention correlated most with placement near navigational elements (ecommerce), and lack of alternatives (captcha), staticness of overlay (gallery). That most likely was accidental attention, because the users did not start reading the banners. Spider plots confirm that, gaze paths leading to fixations over banners indicate accidental seizure of attention, which is later quickly corrected by the user.
 - During later tasks, users fixated on the banners less. Effect of banner blindness might be increased by familiarity with the website interface and task.
